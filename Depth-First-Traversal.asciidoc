@@ -1,0 +1,8 @@
+Steps:
+1. Put the Current source node to the stack
+2. while loop until stack is empty
+   2.1 Peek and Pop a vertex from Stack
+   2.2 if vertex is not visited then print and mark it visited
+   2.3 get adjacency list of popped vertex
+   2.4 iterate whole list and push all vertices if not visited
+       
